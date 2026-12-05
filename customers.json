@@ -448,6 +448,59 @@
     "phone": "9398765432",
     "city": "Mumbai",
     "registration_date": "2023-05-31"
+  },
+  {
+    "customer_id": 145,
+    "first_name": "Ritu",
+    "last_name": "Kapoor",
+    "email": "user145@example.com",
+    "phone": "9443210987",
+    "city": "Chennai",
+    "registration_date": "2023-11-09"
+  },
+  {
+    "customer_id": 146,
+    "first_name": "Dev",
+    "last_name": "Mehta",
+    "email": "user146@example.com",
+    "phone": "9432109876",
+    "city": "Pune",
+    "registration_date": "2023-07-27"
+  },
+  {
+    "customer_id": 147,
+    "first_name": "Shikha",
+    "last_name": "Singh",
+    "email": "user147@example.com",
+    "phone": "9421098765",
+    "city": "Ahmedabad",
+    "registration_date": "2023-10-12"
+  },
+  {
+    "customer_id": 148,
+    "first_name": "Mahesh",
+    "last_name": "Patel",
+    "email": "user148@example.com",
+    "phone": "9410987654",
+    "city": "Kolkata",
+    "registration_date": "2024-02-15"
+  },
+  {
+    "customer_id": 149,
+    "first_name": "Tanya",
+    "last_name": "Verma",
+    "email": "user149@example.com",
+    "phone": "9409876543",
+    "city": "Delhi",
+    "registration_date": "2023-06-20"
+  },
+  {
+    "customer_id": 150,
+    "first_name": "Aman",
+    "last_name": "Joshi",
+    "email": "user150@example.com",
+    "phone": "9398765432",
+    "city": "Mumbai",
+    "registration_date": "2023-05-31"
   }
-
 ]
